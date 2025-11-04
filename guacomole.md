@@ -3,7 +3,7 @@
 ## Ingredients
 
 *avocado
-*lemon
+*lime
 *tomato
 *onions
 *salt
